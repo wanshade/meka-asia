@@ -44,19 +44,6 @@ const projects = [
       "Halo Meka Asia, saya tertarik dengan informasi unit Living Asia.",
   },
   {
-    name: "Green Asia",
-    category: "Hunian hijau",
-    location: "Bagik Polak, Labuapi",
-    statusLabel: "Established",
-    image: "/portofolio/Green Asia.jpg",
-    hoverImage: "/portofolio/Green Asia hover.jpg",
-    description:
-      "Pengembangan hunian dengan akses kawasan Lombok Barat dan pilihan rumah untuk kebutuhan komersil maupun subsidi.",
-    imagePlaceholder: "Green neighborhood",
-    whatsappMessage:
-      "Halo Meka Asia, saya ingin menanyakan ketersediaan rumah di Green Asia.",
-  },
-  {
     name: "Green Tamarin",
     category: "Perumahan subsidi",
     location: "Bagik Polak, Labuapi",
@@ -66,19 +53,6 @@ const projects = [
     imagePlaceholder: "Compact home",
     whatsappMessage:
       "Halo Meka Asia, saya ingin informasi lengkap tentang Green Tamarin.",
-  },
-  {
-    name: "Polinesia",
-    category: "Perumahan subsidi",
-    location: "Lombok Barat",
-    statusLabel: "Portfolio",
-    image: "/portofolio/Polinesia.jpg",
-    hoverImage: "/portofolio/Polinesia hover.jpg",
-    description:
-      "Bagian dari portofolio hunian Meka Asia dengan fokus pada akses, nilai kawasan, dan desain yang mudah dikembangkan.",
-    imagePlaceholder: "Site plan",
-    whatsappMessage:
-      "Halo Meka Asia, saya ingin konsultasi tentang project Polinesia.",
   },
   {
     name: "Lavida",
@@ -105,6 +79,32 @@ const projects = [
     imagePlaceholder: "Neighborhood block",
     whatsappMessage:
       "Halo Meka Asia, saya ingin menanyakan unit Melanesia.",
+  },
+  {
+    name: "Green Asia",
+    category: "Hunian hijau",
+    location: "Bagik Polak, Labuapi",
+    statusLabel: "Established",
+    image: "/portofolio/Green Asia.jpg",
+    hoverImage: "/portofolio/Green Asia hover.jpg",
+    description:
+      "Pengembangan hunian dengan akses kawasan Lombok Barat dan pilihan rumah untuk kebutuhan komersil maupun subsidi.",
+    imagePlaceholder: "Green neighborhood",
+    whatsappMessage:
+      "Halo Meka Asia, saya ingin menanyakan ketersediaan rumah di Green Asia.",
+  },
+  {
+    name: "Polinesia",
+    category: "Perumahan subsidi",
+    location: "Lombok Barat",
+    statusLabel: "Portfolio",
+    image: "/portofolio/Polinesia.jpg",
+    hoverImage: "/portofolio/Polinesia hover.jpg",
+    description:
+      "Bagian dari portofolio hunian Meka Asia dengan fokus pada akses, nilai kawasan, dan desain yang mudah dikembangkan.",
+    imagePlaceholder: "Site plan",
+    whatsappMessage:
+      "Halo Meka Asia, saya ingin konsultasi tentang project Polinesia.",
   },
 ];
 

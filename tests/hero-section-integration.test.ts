@@ -35,6 +35,15 @@ test("hero component uses local Meka Asia assets and preserves required CTAs", (
   assert.doesNotMatch(hero, /tailark|Build 10x Faster|dna-video|html\.tailus\.io|nvidia\.svg/);
 });
 
+test("homepage portfolio cards keep Green Asia and Polinesia last", () => {
+  const page = readFileSync("app/page.tsx", "utf8");
+  const projectsSource = page.match(/const projects = \[([\s\S]*?)\];/)?.[1];
+  assert.ok(projectsSource);
+  const projectNames = Array.from(projectsSource.matchAll(/name: "([^"]+)"/g), (match) => match[1]);
+
+  assert.deepEqual(projectNames, ["Living Asia", "Green Tamarin", "Lavida", "Melanesia", "Green Asia", "Polinesia"]);
+});
+
 test("shadcn UI dependency files exist at the default ui path", () => {
   for (const path of [
     "lib/utils.ts",
