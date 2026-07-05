@@ -44,6 +44,53 @@ test("homepage portfolio cards keep Green Asia and Polinesia last", () => {
   assert.deepEqual(projectNames, ["Living Asia", "Green Tamarin", "Lavida", "Melanesia", "Green Asia", "Polinesia"]);
 });
 
+test("homepage uses the Vasaka Bali-inspired warm green palette", () => {
+  const page = readFileSync("app/page.tsx", "utf8");
+  const globals = readFileSync("app/globals.css", "utf8");
+  const hero = readFileSync("components/ui/hero-section-5.tsx", "utf8");
+  const combined = `${page}\n${globals}\n${hero}`;
+
+  for (const color of ["#fcf9f3", "#453e28", "#234735", "#e0c783", "#f5eed9"]) {
+    assert.match(combined, new RegExp(color, "i"));
+  }
+
+  assert.doesNotMatch(combined, /#024ad8|#0e3191|#f0f4ff|rgba\(2,74,216/i);
+});
+
+test("footer watermark text uses Vasaka gold instead of white", () => {
+  const page = readFileSync("app/page.tsx", "utf8");
+  const footerSource = page.match(/<footer[\s\S]*?<\/footer>/)?.[0];
+
+  assert.ok(footerSource);
+  assert.match(footerSource, /text-\[#e0c783\]\/\[0\.14\]/);
+  assert.doesNotMatch(footerSource, /text-white\/\[0\.07\]/);
+});
+
+test("footer copy and links use gold text treatments", () => {
+  const page = readFileSync("app/page.tsx", "utf8");
+  const footerSource = page.match(/<footer[\s\S]*?<\/footer>/)?.[0];
+
+  assert.ok(footerSource);
+  assert.match(footerSource, /text-\[#e0c783\]\/70/);
+  assert.match(footerSource, /text-\[#e0c783\]\/80/);
+  assert.match(footerSource, /hover:text-\[#e0c783\]/);
+  assert.doesNotMatch(footerSource, /text-white\/(42|58|62)/);
+  assert.doesNotMatch(footerSource, /hover:text-white/);
+});
+
+test("footer masks only the logo text to gold", () => {
+  const page = readFileSync("app/page.tsx", "utf8");
+  const footerSource = page.match(/<footer[\s\S]*?<\/footer>/)?.[0];
+
+  assert.ok(footerSource);
+  assert.match(footerSource, /<Image\s+src="\/brand\/meka-asia-logo-footer-white\.png"/);
+  assert.match(footerSource, /aria-hidden="true"/);
+  assert.match(footerSource, /aria-label="Meka Asia Property"/);
+  assert.match(footerSource, /absolute inset-y-0 left-\[73px\] right-0 bg-\[#e0c783\]/);
+  assert.match(footerSource, /\[mask-position:-73px_center\]/);
+  assert.match(footerSource, /\[mask-size:240px_48px\]/);
+});
+
 test("shadcn UI dependency files exist at the default ui path", () => {
   for (const path of [
     "lib/utils.ts",

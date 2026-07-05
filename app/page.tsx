@@ -201,17 +201,17 @@ export default async function Home() {
   const user = await getCurrentUser();
 
   return (
-    <main className="min-h-screen overflow-hidden bg-[#f6f7f5] text-[#151515]">
+    <main className="min-h-screen overflow-hidden bg-[#fcf9f3] text-[#453e28]">
       <HeroSection user={user} whatsappHref={whatsappLink(heroMessage)} />
 
-      <section id="profil" className="border-b border-[#dedfd8] bg-white">
+      <section id="profil" className="border-b border-[#e9edeb] bg-white">
         <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 md:py-20">
           <div className="grid gap-10 pb-14 md:grid-cols-12">
             <div className="md:col-span-4">
-              <p className="text-xs font-medium uppercase tracking-normal text-[#85857c]">
+              <p className="text-xs font-medium uppercase tracking-normal text-[#5e5437]">
                 [01] Company profile
               </p>
-              <p className="mt-10 max-w-xs text-sm leading-7 text-[#85857c] md:mt-20">
+              <p className="mt-10 max-w-xs text-sm leading-7 text-[#5e5437] md:mt-20">
                 PT. Meka Asia Property adalah perusahaan real estate &amp;
                 property yang berdiri sejak 14 Juli 2018 dan menjadi
                 sub-bagian dari Daya Cipta Group. Sebagai salah satu perusahaan
@@ -225,7 +225,7 @@ export default async function Home() {
                 ].map((award) => (
                   <div
                     key={award}
-                    className="flex items-center gap-3 rounded-lg border border-[#dedfd8] bg-[#f6f7f5] p-3 shadow-[0_14px_36px_rgba(2,74,216,0.06)]"
+                    className="flex items-center gap-3 rounded-lg border border-[#e9edeb] bg-[#fcf9f3] p-3 shadow-[0_14px_36px_rgba(224,199,131,0.18)]"
                   >
                     <Image
                       src="/awards/rei-award-cutout.png"
@@ -235,10 +235,10 @@ export default async function Home() {
                       className="size-14 shrink-0 object-contain"
                     />
                     <div>
-                      <p className="text-xs font-medium uppercase tracking-normal text-[#85857c]">
+                      <p className="text-xs font-medium uppercase tracking-normal text-[#5e5437]">
                         Penghargaan
                       </p>
-                      <p className="mt-1 text-xs font-medium leading-4 text-[#151515]">
+                      <p className="mt-1 text-xs font-medium leading-4 text-[#453e28]">
                         {award}
                       </p>
                     </div>
@@ -247,12 +247,12 @@ export default async function Home() {
               </div>
             </div>
             <div className="md:col-span-8">
-              <h2 className="max-w-4xl text-3xl font-medium leading-tight tracking-normal text-[#151515] md:text-5xl">
+              <h2 className="max-w-4xl text-3xl font-medium leading-tight tracking-normal text-[#453e28] md:text-5xl">
                 Membangun hunian yang nyaman dan kawasan properti yang
                 bertumbuh bersama masyarakat Lombok.
               </h2>
-              <div className="profile-slideshow mt-9 overflow-hidden rounded-xl border border-[#dedfd8] bg-[#f6f7f5]">
-                <div className="relative min-h-[360px] overflow-hidden bg-[#0b1f39] sm:min-h-[430px]">
+              <div className="profile-slideshow mt-9 overflow-hidden rounded-xl border border-[#e9edeb] bg-[#fcf9f3]">
+                <div className="relative min-h-[360px] overflow-hidden bg-[#0b1711] sm:min-h-[430px]">
                   {bannerSlides.map((slide, index) => (
                     <figure
                       key={slide.name}
@@ -280,14 +280,14 @@ export default async function Home() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="grid gap-10 md:grid-cols-12 md:items-end">
             <div className="md:col-span-5">
-              <p className="text-xs font-medium uppercase tracking-normal text-[#024ad8]">
+              <p className="text-xs font-medium uppercase tracking-normal text-[#234735]">
                 What we build
               </p>
-              <h2 className="mt-4 text-4xl font-medium leading-tight tracking-normal text-[#151515] md:text-6xl">
+              <h2 className="mt-4 text-4xl font-medium leading-tight tracking-normal text-[#453e28] md:text-6xl">
                 Property value is designed before construction starts.
               </h2>
             </div>
-            <p className="max-w-2xl text-base leading-8 text-[#62635d] md:col-span-6 md:col-start-7 md:text-lg">
+            <p className="max-w-2xl text-base leading-8 text-[#5e5437] md:col-span-6 md:col-start-7 md:text-lg">
               Kami tidak hanya menjual unit. Kami mengelola rangkaian keputusan
               dari lokasi, akses, legalitas, utilitas, arsitektur, hingga
               pengalaman pembeli agar setiap kawasan memiliki arah nilai yang
@@ -295,16 +295,16 @@ export default async function Home() {
             </p>
           </div>
 
-          <div className="mt-14 grid gap-px overflow-hidden rounded-xl border border-[#dedfd8] bg-[#dedfd8] md:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-14 grid gap-px overflow-hidden rounded-xl border border-[#e9edeb] bg-[#e9edeb] md:grid-cols-2 lg:grid-cols-4">
             {capabilities.map((item) => (
-              <article key={item.title} className="bg-[#f6f7f5] p-7 md:p-8">
-                <div className="mb-8 flex size-11 items-center justify-center rounded-lg border border-[#d0d0c8] bg-[#f0f4ff] text-sm font-semibold text-[#0e3191]">
+              <article key={item.title} className="bg-[#fcf9f3] p-7 md:p-8">
+                <div className="mb-8 flex size-11 items-center justify-center rounded-lg border border-[#bbc6c0] bg-[#f5eed9] text-sm font-semibold text-[#234735]">
                   {item.step}
                 </div>
-                <h3 className="text-xl font-semibold tracking-normal text-[#151515]">
+                <h3 className="text-xl font-semibold tracking-normal text-[#453e28]">
                   {item.title}
                 </h3>
-                <p className="mt-4 text-sm leading-7 text-[#62635d]">
+                <p className="mt-4 text-sm leading-7 text-[#5e5437]">
                   {item.body}
                 </p>
               </article>
@@ -313,14 +313,14 @@ export default async function Home() {
         </div>
       </section>
 
-      <section id="project" className="bg-[#f6f7f5] py-20 md:py-28">
+      <section id="project" className="bg-[#fcf9f3] py-20 md:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="grid gap-10 md:grid-cols-12">
             <div className="md:col-span-5">
-              <p className="text-xs font-medium uppercase tracking-normal text-[#024ad8]">
+              <p className="text-xs font-medium uppercase tracking-normal text-[#234735]">
                 Portfolio
               </p>
-              <h2 className="mt-4 text-4xl font-medium leading-tight tracking-normal text-[#151515] md:text-6xl">
+              <h2 className="mt-4 text-4xl font-medium leading-tight tracking-normal text-[#453e28] md:text-6xl">
                 A curated property portfolio for Lombok growth.
               </h2>
             </div>
@@ -330,9 +330,9 @@ export default async function Home() {
             {projects.map((project) => (
               <article
                 key={project.name}
-                className="group overflow-hidden rounded-xl border border-[#dedfd8] bg-[#ffffff] transition hover:border-[#d0d0c8]"
+                className="group overflow-hidden rounded-xl border border-[#e9edeb] bg-[#ffffff] transition hover:border-[#bbc6c0]"
               >
-                <div className="project-image relative min-h-64 overflow-hidden border-b border-[#dedfd8] bg-[#f0f4ff]">
+                <div className="project-image relative min-h-64 overflow-hidden border-b border-[#e9edeb] bg-[#f5eed9]">
                   {project.image ? (
                     <>
                       <Image
@@ -350,7 +350,7 @@ export default async function Home() {
                         className="scale-[1.03] object-cover opacity-0 transition duration-700 group-hover:scale-100 group-hover:opacity-100"
                         aria-hidden="true"
                       />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#061322]/34 via-transparent to-transparent" />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#0b1711]/34 via-transparent to-transparent" />
                     </>
                   ) : (
                     <>
@@ -360,26 +360,26 @@ export default async function Home() {
                       <div className="project-block project-block-c" />
                     </>
                   )}
-                  <div className="absolute left-4 top-4 rounded-full border border-[#d0d0c8] bg-[#f6f7f5]/80 px-3 py-1 text-xs text-[#62635d]">
+                  <div className="absolute left-4 top-4 rounded-full border border-[#bbc6c0] bg-[#fcf9f3]/80 px-3 py-1 text-xs text-[#5e5437]">
                     {project.category}
                   </div>
                 </div>
                 <div className="p-6">
-                  <div className="mb-4 flex items-center justify-between gap-4 text-sm text-[#85857c]">
+                  <div className="mb-4 flex items-center justify-between gap-4 text-sm text-[#5e5437]">
                     <span>{project.location}</span>
-                    <span className="rounded-full border border-[#d0d0c8] bg-[#f0f4ff] px-3 py-1 text-xs text-[#62635d]">
+                    <span className="rounded-full border border-[#bbc6c0] bg-[#f5eed9] px-3 py-1 text-xs text-[#5e5437]">
                       {project.statusLabel}
                     </span>
                   </div>
-                  <h3 className="text-2xl font-medium tracking-normal text-[#151515]">
+                  <h3 className="text-2xl font-medium tracking-normal text-[#453e28]">
                     {project.name}
                   </h3>
-                  <p className="mt-4 text-sm leading-7 text-[#62635d]">
+                  <p className="mt-4 text-sm leading-7 text-[#5e5437]">
                     {project.description}
                   </p>
                   <a
                     href={whatsappLink(project.whatsappMessage)}
-                    className="mt-6 inline-flex text-sm font-medium text-[#024ad8] transition hover:text-[#0e3191]"
+                    className="mt-6 inline-flex text-sm font-medium text-[#234735] underline decoration-[#e0c783] decoration-2 underline-offset-4 transition hover:text-[#234735]"
                   >
                     Discuss project
                   </a>
@@ -390,7 +390,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <section id="model" className="bg-[#151515] py-20 text-white md:py-28">
+      <section id="model" className="bg-[#453e28] py-20 text-white md:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="grid gap-12 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-5">
@@ -424,8 +424,8 @@ export default async function Home() {
           className="absolute inset-0 object-cover object-center"
           aria-hidden="true"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#061322]/78 via-[#061322]/42 to-[#061322]/10" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#061322]/48 via-transparent to-white/12" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#0b1711]/78 via-[#0b1711]/42 to-[#0b1711]/10" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0b1711]/48 via-transparent to-white/12" />
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
           <div className="max-w-3xl">
             <div>
@@ -445,7 +445,7 @@ export default async function Home() {
                   href={whatsappLink(
                     "Halo Meka Asia, saya ingin konsultasi properti.",
                   )}
-                  className="inline-flex min-h-12 items-center justify-center rounded-lg bg-white px-5 text-sm font-medium text-[#151515] transition hover:bg-white/88 focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-white"
+                  className="inline-flex min-h-12 items-center justify-center rounded-lg bg-white px-5 text-sm font-medium text-[#453e28] transition hover:bg-white/88 focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-white"
                 >
                   Konsultasi via WhatsApp
                 </a>
@@ -462,31 +462,31 @@ export default async function Home() {
         </div>
       </section>
 
-      <section id="faq" className="border-t border-[#dedfd8] bg-[#ffffff] py-20 md:py-28">
+      <section id="faq" className="border-t border-[#e9edeb] bg-[#ffffff] py-20 md:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <p className="text-xs font-medium uppercase tracking-normal text-[#024ad8]">
+            <p className="text-xs font-medium uppercase tracking-normal text-[#234735]">
               FAQ
             </p>
-            <h2 className="mt-4 text-4xl font-medium leading-tight tracking-normal text-[#151515] md:text-6xl">
+            <h2 className="mt-4 text-4xl font-medium leading-tight tracking-normal text-[#453e28] md:text-6xl">
               Clear answers before you visit.
             </h2>
-            <p className="mt-6 max-w-md text-base leading-8 text-[#62635d]">
+            <p className="mt-6 max-w-md text-base leading-8 text-[#5e5437]">
               Informasi awal untuk membantu Anda memahami pembiayaan,
               legalitas, portfolio, dan jadwal survei bersama tim Meka Asia.
             </p>
           </div>
 
-          <div className="flex flex-col divide-y divide-[#dedfd8] border-y border-[#dedfd8] lg:col-span-7">
+          <div className="flex flex-col divide-y divide-[#e9edeb] border-y border-[#e9edeb] lg:col-span-7">
             {faqs.map((item) => (
               <details key={item.question} className="group [&_summary::-webkit-details-marker]:hidden">
-                <summary className="flex cursor-pointer items-center justify-between gap-5 py-6 text-lg font-semibold tracking-normal text-[#151515]">
+                <summary className="flex cursor-pointer items-center justify-between gap-5 py-6 text-lg font-semibold tracking-normal text-[#453e28]">
                   {item.question}
-                  <span className="shrink-0 text-[#85857c] transition duration-300 group-open:rotate-180">
+                  <span className="shrink-0 text-[#5e5437] transition duration-300 group-open:rotate-180">
                     v
                   </span>
                 </summary>
-                <div className="pb-6 text-sm leading-7 text-[#62635d] md:max-w-2xl">
+                <div className="pb-6 text-sm leading-7 text-[#5e5437] md:max-w-2xl">
                   {item.answer}
                 </div>
               </details>
@@ -495,18 +495,22 @@ export default async function Home() {
         </div>
       </section>
 
-      <footer className="relative overflow-hidden bg-[#204130] text-white">
+      <footer className="relative overflow-hidden bg-[#234735] text-white">
         <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 md:py-20">
           <div className="grid gap-10 border-b border-white/10 py-14 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <Image
-                src="/brand/meka-asia-logo-footer-white.png"
-                alt="Meka Asia Property"
-                width={240}
-                height={48}
-                className="h-12 w-auto object-contain"
-              />
-              <p className="mt-6 max-w-md text-sm leading-7 text-white/58">
+              <div className="relative h-12 w-[240px]" aria-label="Meka Asia Property">
+                <Image
+                  src="/brand/meka-asia-logo-footer-white.png"
+                  alt=""
+                  width={240}
+                  height={48}
+                  className="h-12 w-auto object-contain"
+                  aria-hidden="true"
+                />
+                <div className="absolute inset-y-0 left-[73px] right-0 bg-[#e0c783] [mask-image:url('/brand/meka-asia-logo-footer-white.png')] [mask-position:-73px_center] [mask-repeat:no-repeat] [mask-size:240px_48px]" />
+              </div>
+              <p className="mt-6 max-w-md text-sm leading-7 text-[#e0c783]/70">
                 Pengembang real estate di Lombok yang mengelola portfolio
                 hunian melalui standar perencanaan kawasan, legalitas, dan
                 delivery lapangan.
@@ -514,21 +518,21 @@ export default async function Home() {
             </div>
             <div className="grid gap-8 sm:grid-cols-3 lg:col-span-6 lg:col-start-7">
               <div>
-                <h4 className="text-xs font-medium uppercase tracking-normal text-white/42">
+                <h4 className="text-xs font-medium uppercase tracking-normal text-[#e0c783]/60">
                   Navigate
                 </h4>
-                <ul className="mt-5 space-y-3 text-sm text-white/62">
-                  <li><a href="#home" className="hover:text-white">Home</a></li>
-                  <li><a href="#solusi" className="hover:text-white">Company</a></li>
-                  <li><a href="#project" className="hover:text-white">Portfolio</a></li>
-                  <li><a href="#faq" className="hover:text-white">FAQ</a></li>
+                <ul className="mt-5 space-y-3 text-sm text-[#e0c783]/80">
+                  <li><a href="#home" className="hover:text-[#e0c783]">Home</a></li>
+                  <li><a href="#solusi" className="hover:text-[#e0c783]">Company</a></li>
+                  <li><a href="#project" className="hover:text-[#e0c783]">Portfolio</a></li>
+                  <li><a href="#faq" className="hover:text-[#e0c783]">FAQ</a></li>
                 </ul>
               </div>
               <div>
-                <h4 className="text-xs font-medium uppercase tracking-normal text-white/42">
+                <h4 className="text-xs font-medium uppercase tracking-normal text-[#e0c783]/60">
                   Portfolio
                 </h4>
-                <ul className="mt-5 space-y-3 text-sm text-white/62">
+                <ul className="mt-5 space-y-3 text-sm text-[#e0c783]/80">
                   <li>Living Asia</li>
                   <li>Green Asia</li>
                   <li>Green Tamarin</li>
@@ -538,13 +542,13 @@ export default async function Home() {
                 </ul>
               </div>
               <div>
-                <h4 className="text-xs font-medium uppercase tracking-normal text-white/42">
+                <h4 className="text-xs font-medium uppercase tracking-normal text-[#e0c783]/60">
                   Office
                 </h4>
-                <ul className="mt-5 space-y-3 text-sm text-white/62">
+                <ul className="mt-5 space-y-3 text-sm text-[#e0c783]/80">
                   {contacts.map((item) => (
                     <li key={item.label}>
-                      <span className="block text-white/42">{item.label}</span>
+                      <span className="block text-[#e0c783]/60">{item.label}</span>
                       <span>{item.value}</span>
                     </li>
                   ))}
@@ -554,7 +558,7 @@ export default async function Home() {
           </div>
 
           <div className="flex flex-col gap-5 pt-8 md:flex-row md:items-center md:justify-between">
-            <div className="flex flex-wrap items-center gap-5 text-xs text-white/42">
+            <div className="flex flex-wrap items-center gap-5 text-xs text-[#e0c783]/60">
               <span>Kebijakan Privasi</span>
               <span>Syarat & Ketentuan</span>
               <span>Copyright 2026 Meka Asia Property</span>
@@ -563,7 +567,7 @@ export default async function Home() {
         </div>
 
         <div className="pointer-events-none select-none overflow-hidden text-center">
-          <p className="whitespace-nowrap text-[12vw] font-bold leading-none tracking-normal text-white/[0.07]">
+          <p className="whitespace-nowrap text-[12vw] font-bold leading-none tracking-normal text-[#e0c783]/[0.14]">
             MEKA ASIA
           </p>
         </div>

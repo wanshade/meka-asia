@@ -35,7 +35,7 @@ export function HeroSection({ user, whatsappHref }: HeroSectionProps) {
   return (
     <>
       <HeroHeader user={user} />
-      <section id="home" className="relative overflow-hidden border-b border-[#dedfd8] bg-[#061322] text-white">
+      <section id="home" className="relative overflow-hidden border-b border-[#e9edeb] bg-[#0b1711] text-white">
         <div className="absolute inset-0">
           <video
             aria-hidden="true"
@@ -48,8 +48,8 @@ export function HeroSection({ user, whatsappHref }: HeroSectionProps) {
           >
             <source src="/hero/hero-video.mp4" type="video/mp4" />
           </video>
-          <div className="absolute inset-0 bg-gradient-to-r from-[#061322]/88 via-[#061322]/54 to-[#061322]/16" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#061322]/82 via-transparent to-[#061322]/24" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0b1711]/88 via-[#0b1711]/54 to-[#0b1711]/16" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0b1711]/82 via-transparent to-[#0b1711]/24" />
         </div>
 
         <div className="relative z-10 mx-auto flex min-h-[86svh] max-w-7xl flex-col justify-end px-5 pb-8 pt-28 sm:px-8 md:pb-10 md:pt-32">
@@ -60,7 +60,7 @@ export function HeroSection({ user, whatsappHref }: HeroSectionProps) {
             <div aria-hidden="true" className="mt-6 h-24 sm:h-16" />
 
             <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
-              <Button asChild size="lg" className="h-12 rounded-full bg-white pl-5 pr-3 text-base text-[#151515] hover:bg-white/88">
+              <Button asChild size="lg" className="h-12 rounded-full bg-white pl-5 pr-3 text-base text-[#453e28] hover:bg-white/88">
                 <Link href={whatsappHref}>
                   <span className="text-nowrap">Konsultasi via WhatsApp</span>
                   <ChevronRight className="ml-1 size-5" />
@@ -78,8 +78,8 @@ export function HeroSection({ user, whatsappHref }: HeroSectionProps) {
       <section className="bg-white pb-3 pt-3">
         <div className="group relative m-auto max-w-7xl px-5 sm:px-8">
           <div className="flex flex-col items-center gap-4 md:flex-row">
-            <div className="md:w-44 md:border-r md:border-[#dedfd8] md:pr-6">
-              <p className="text-center text-sm font-medium text-[#62635d] md:text-end">Our Projects</p>
+            <div className="md:w-44 md:border-r md:border-[#e9edeb] md:pr-6">
+              <p className="text-center text-sm font-medium text-[#5e5437] md:text-end">Our Projects</p>
             </div>
             <div className="relative py-2 md:w-[calc(100%-11rem)]">
               <InfiniteSlider speedOnHover={20} speed={36} gap={20}>
@@ -123,7 +123,7 @@ function HeroHeader({ user }: Pick<HeroSectionProps, 'user'>) {
   return (
     <header>
       <nav data-state={menuState && 'active'} className="group fixed z-30 w-full pt-2">
-        <div className={cn('mx-auto max-w-7xl rounded-xl border border-[#dedfd8] bg-white/90 px-4 shadow-[0_14px_42px_rgba(21,21,21,0.08)] backdrop-blur-2xl transition-all duration-300 sm:px-5', scrolled && 'bg-white/95')}>
+        <div className={cn('mx-auto max-w-7xl rounded-xl border border-[#e9edeb] bg-white/90 px-4 shadow-[0_14px_42px_rgba(21,21,21,0.08)] backdrop-blur-2xl transition-all duration-300 sm:px-5', scrolled && 'bg-white/95')}>
           <motion.div className={cn('relative flex flex-wrap items-center justify-between gap-4 py-1.5 duration-200 lg:gap-0 lg:py-2', scrolled && 'lg:py-2')}>
             <div className="flex w-full items-center justify-between gap-8 lg:w-auto">
               <Link href="/" aria-label="Meka Asia home" className="flex items-center">
@@ -133,7 +133,7 @@ function HeroHeader({ user }: Pick<HeroSectionProps, 'user'>) {
               <button
                 onClick={() => setMenuState(!menuState)}
                 aria-label={menuState ? 'Close Menu' : 'Open Menu'}
-                className="relative z-20 -m-2 -mr-3 block min-h-10 min-w-10 cursor-pointer p-2 text-[#151515] lg:hidden"
+                className="relative z-20 -m-2 -mr-3 block min-h-10 min-w-10 cursor-pointer p-2 text-[#453e28] lg:hidden"
               >
                 <Menu className="m-auto size-6 duration-200 group-data-[state=active]:rotate-180 group-data-[state=active]:scale-0 group-data-[state=active]:opacity-0" />
                 <X className="absolute inset-0 m-auto size-6 -rotate-180 scale-0 opacity-0 duration-200 group-data-[state=active]:rotate-0 group-data-[state=active]:scale-100 group-data-[state=active]:opacity-100" />
@@ -143,7 +143,7 @@ function HeroHeader({ user }: Pick<HeroSectionProps, 'user'>) {
                 <ul className="flex gap-5 text-sm">
                   {menuItems.map((item) => (
                     <li key={item.name}>
-                      <Link href={item.href} className="block text-[#62635d] duration-150 hover:text-[#151515]">
+                      <Link href={item.href} className="block text-[#5e5437] duration-150 hover:text-[#453e28]">
                         <span>{item.name}</span>
                       </Link>
                     </li>
@@ -152,19 +152,19 @@ function HeroHeader({ user }: Pick<HeroSectionProps, 'user'>) {
               </div>
             </div>
 
-            <div className="mb-4 hidden w-full flex-wrap items-center justify-end space-y-6 rounded-2xl border border-[#dedfd8] bg-white p-5 shadow-2xl shadow-zinc-300/20 group-data-[state=active]:block md:flex-nowrap lg:m-0 lg:flex lg:w-fit lg:gap-5 lg:space-y-0 lg:border-transparent lg:bg-transparent lg:p-0 lg:shadow-none lg:group-data-[state=active]:flex">
+            <div className="mb-4 hidden w-full flex-wrap items-center justify-end space-y-6 rounded-2xl border border-[#e9edeb] bg-white p-5 shadow-2xl shadow-zinc-300/20 group-data-[state=active]:block md:flex-nowrap lg:m-0 lg:flex lg:w-fit lg:gap-5 lg:space-y-0 lg:border-transparent lg:bg-transparent lg:p-0 lg:shadow-none lg:group-data-[state=active]:flex">
               <div className="lg:hidden">
                 <ul className="space-y-6 text-base">
                   {menuItems.map((item) => (
                     <li key={item.name}>
-                      <Link href={item.href} className="block text-[#62635d] duration-150 hover:text-[#151515]">
+                      <Link href={item.href} className="block text-[#5e5437] duration-150 hover:text-[#453e28]">
                         <span>{item.name}</span>
                       </Link>
                     </li>
                   ))}
                 </ul>
               </div>
-              <Button asChild size="sm" className="h-8 w-full bg-[#204130] px-3 text-xs text-white hover:bg-[#173426] sm:w-auto">
+              <Button asChild size="sm" className="h-8 w-full bg-[#234735] px-3 text-xs text-white hover:bg-[#193226] sm:w-auto">
                 <Link href={user ? "/dashboard" : "/login"}>
                   <span>{user ? "Dashboard" : "Login"}</span>
                 </Link>

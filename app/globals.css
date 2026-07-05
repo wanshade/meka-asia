@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f6f7f5;
-  --foreground: #151515;
+  --background: #fcf9f3;
+  --foreground: #453e28;
 }
 
 @theme inline {
@@ -24,7 +24,7 @@ html {
 }
 
 ::selection {
-  background: #024ad8;
+  background: #234735;
   color: #ffffff;
 }
 
@@ -89,7 +89,7 @@ html {
 }
 
 .nav-link-simple:hover {
-  color: #151515;
+  color: #453e28;
 }
 
 .nav-link-simple::after {
@@ -99,7 +99,7 @@ html {
   right: 0;
   bottom: 3px;
   height: 1px;
-  background: #024ad8;
+  background: #234735;
   transform: scaleX(0);
   transform-origin: center;
   transition: transform 180ms ease;
@@ -127,7 +127,7 @@ html {
   overflow: hidden;
   opacity: 0;
   white-space: nowrap;
-  border-right: 0.045em solid #024ad8;
+  border-right: 0.045em solid #234735;
 }
 
 .hero-writing-wrap::before {
@@ -148,14 +148,14 @@ html {
   4% {
     width: 0;
     opacity: 1;
-    border-color: #024ad8;
+    border-color: #234735;
   }
 
   24%,
   42% {
     width: 8.4ch;
     opacity: 1;
-    border-color: #024ad8;
+    border-color: #234735;
   }
 
   46% {
@@ -166,7 +166,7 @@ html {
   52% {
     width: 0;
     opacity: 1;
-    border-color: #024ad8;
+    border-color: #234735;
   }
 
   53%,
@@ -187,14 +187,14 @@ html {
   56% {
     width: 0;
     opacity: 1;
-    border-color: #024ad8;
+    border-color: #234735;
   }
 
   76%,
   92% {
     width: 7.5ch;
     opacity: 1;
-    border-color: #024ad8;
+    border-color: #234735;
   }
 
   96% {
@@ -204,18 +204,18 @@ html {
   100% {
     width: 0;
     opacity: 1;
-    border-color: #024ad8;
+    border-color: #234735;
   }
 }
 
 .lombok-pattern-section {
-  background-color: #f0f4ff;
+  background-color: #f5eed9;
   background-image:
     linear-gradient(
       180deg,
-      rgba(240, 244, 255, 0.32),
+      rgba(245, 238, 217, 0.52),
       rgba(255, 255, 255, 0.26) 44%,
-      rgba(240, 244, 255, 0.36)
+      rgba(245, 238, 217, 0.48)
     ),
     linear-gradient(90deg, rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0.08)),
     url("/patterns/architecture-blueprint-pattern.png");
@@ -273,7 +273,7 @@ html {
 
 .pattern-panel {
   position: absolute;
-  border: 1px solid #dedfd8;
+  border: 1px solid #e9edeb;
   border-radius: 16px;
   background: rgba(255, 255, 255, 0.72);
   box-shadow: 0 18px 54px rgba(21, 21, 21, 0.06);
@@ -305,7 +305,7 @@ html {
 .pattern-dot {
   position: absolute;
   border-radius: 999px;
-  background: #024ad8;
+  background: #234735;
 }
 
 .pattern-dot-a {
@@ -336,14 +336,14 @@ html {
 
 .pattern-caption span {
   display: block;
-  color: #85857c;
+  color: #5e5437;
   font-size: 12px;
 }
 
 .pattern-caption strong {
   display: block;
   margin-top: 4px;
-  color: #151515;
+  color: #453e28;
   font-size: 15px;
   font-weight: 500;
 }
@@ -416,7 +416,7 @@ html {
 
 .visual-house span {
   display: block;
-  border: 1px solid #d0d0c8;
+  border: 1px solid #bbc6c0;
   background:
     linear-gradient(180deg, rgba(247, 248, 248, 0.1), transparent),
     #e9edf8;
@@ -441,7 +441,7 @@ html {
   position: absolute;
   inset: auto 0 0;
   height: 38%;
-  border-top: 1px solid #d0d0c8;
+  border-top: 1px solid #bbc6c0;
   background:
     repeating-linear-gradient(
       -18deg,
@@ -457,7 +457,7 @@ html {
   position: absolute;
   left: 18px;
   bottom: 18px;
-  border: 1px solid #d0d0c8;
+  border: 1px solid #bbc6c0;
   border-radius: 10px;
   background: rgba(21, 21, 21, 0.82);
   padding: 12px 14px;
@@ -505,7 +505,7 @@ html {
 
 .project-block {
   position: absolute;
-  border: 1px solid #d0d0c8;
+  border: 1px solid #bbc6c0;
   border-radius: 8px;
   background:
     linear-gradient(180deg, rgba(247, 248, 248, 0.11), transparent),
