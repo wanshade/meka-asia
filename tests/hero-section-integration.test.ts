@@ -11,6 +11,14 @@ test("homepage renders the reusable shadcn hero with auth and WhatsApp wiring", 
   assert.doesNotMatch(page, /<nav className="sticky top-0/);
 });
 
+test("homepage navbar stays in document flow instead of following scroll", () => {
+  const hero = readFileSync("components/ui/hero-section-5.tsx", "utf8");
+
+  assert.match(hero, /<nav[^>]+className="group w-full pt-2"/);
+  assert.doesNotMatch(hero, /className="group fixed/);
+  assert.doesNotMatch(hero, /useScroll|scrollYProgress|scrolled/);
+});
+
 test("hero component uses local Meka Asia assets and preserves required CTAs", () => {
   const hero = readFileSync("components/ui/hero-section-5.tsx", "utf8");
 

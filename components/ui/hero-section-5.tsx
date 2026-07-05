@@ -4,7 +4,7 @@ import React from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { ChevronRight, Menu, X } from 'lucide-react'
-import { motion, useScroll } from 'motion/react'
+import { motion } from 'motion/react'
 
 import { Button } from '@/components/ui/button'
 import { InfiniteSlider } from '@/components/ui/infinite-slider'
@@ -110,21 +110,12 @@ export function HeroSection({ user, whatsappHref }: HeroSectionProps) {
 
 function HeroHeader({ user }: Pick<HeroSectionProps, 'user'>) {
   const [menuState, setMenuState] = React.useState(false)
-  const [scrolled, setScrolled] = React.useState(false)
-  const { scrollYProgress } = useScroll()
-
-  React.useEffect(() => {
-    const unsubscribe = scrollYProgress.on('change', (latest) => {
-      setScrolled(latest > 0.05)
-    })
-    return () => unsubscribe()
-  }, [scrollYProgress])
 
   return (
     <header>
-      <nav data-state={menuState && 'active'} className="group fixed z-30 w-full pt-2">
-        <div className={cn('mx-auto max-w-7xl rounded-xl border border-[#e9edeb] bg-white/90 px-4 shadow-[0_14px_42px_rgba(21,21,21,0.08)] backdrop-blur-2xl transition-all duration-300 sm:px-5', scrolled && 'bg-white/95')}>
-          <motion.div className={cn('relative flex flex-wrap items-center justify-between gap-4 py-1.5 duration-200 lg:gap-0 lg:py-2', scrolled && 'lg:py-2')}>
+      <nav data-state={menuState && 'active'} className="group w-full pt-2">
+        <div className="mx-auto max-w-7xl rounded-xl border border-[#e9edeb] bg-white/90 px-4 shadow-[0_14px_42px_rgba(21,21,21,0.08)] backdrop-blur-2xl transition-all duration-300 sm:px-5">
+          <motion.div className="relative flex flex-wrap items-center justify-between gap-4 py-1.5 duration-200 lg:gap-0 lg:py-2">
             <div className="flex w-full items-center justify-between gap-8 lg:w-auto">
               <Link href="/" aria-label="Meka Asia home" className="flex items-center">
                 <Logo />
