@@ -1,0 +1,20 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Meka Asia Property</title>
+  <desc id="desc">Geometric green and blue Meka Asia monogram mark.</desc>
+  <defs>
+    <linearGradient id="green" x1="36" y1="48" x2="136" y2="228" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4FCB64"/>
+      <stop offset="1" stop-color="#0A7A39"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="120" y1="36" x2="220" y2="224" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1264F4"/>
+      <stop offset="1" stop-color="#063D9E"/>
+    </linearGradient>
+  </defs>
+  <path d="M36 48L84 96L36 144V48Z" fill="url(#green)"/>
+  <path d="M36 184L136 84V128L36 228V184Z" fill="url(#green)"/>
+  <path d="M136 40V84L36 184V140L136 40Z" fill="url(#green)"/>
+  <path d="M120 136L220 36V80L120 180V136Z" fill="url(#blue)"/>
+  <path d="M120 180L220 80V124L120 224V180Z" fill="url(#blue)" opacity="0.92"/>
+  <path d="M220 132V220L176 176L220 132Z" fill="url(#blue)"/>
+</svg>

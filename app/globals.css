@@ -1,0 +1,534 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f7f5;
+  --foreground: #151515;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: #024ad8;
+  color: #ffffff;
+}
+
+@keyframes portfolio-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.portfolio-marquee {
+  animation: portfolio-marquee 46s linear infinite;
+  will-change: transform;
+}
+
+.marquee-shell {
+  -webkit-mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 5%,
+    #000 95%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 5%,
+    #000 95%,
+    transparent
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-marquee {
+    animation: none;
+  }
+
+  .hero-writing {
+    position: static;
+    width: auto;
+    opacity: 1;
+    animation: none;
+  }
+
+  .hero-writing-property {
+    display: none;
+  }
+}
+
+.hero-title,
+.hero-note {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.nav-link-simple {
+  position: relative;
+  padding: 8px 0;
+  transition: color 180ms ease;
+}
+
+.nav-link-simple:hover {
+  color: #151515;
+}
+
+.nav-link-simple::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 3px;
+  height: 1px;
+  background: #024ad8;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 180ms ease;
+}
+
+.nav-link-simple:hover::after {
+  transform: scaleX(1);
+}
+
+.hero-writing-wrap {
+  display: inline-block;
+  position: relative;
+  width: 8.4ch;
+  text-align: left;
+  vertical-align: baseline;
+}
+
+.hero-writing {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: inline-block;
+  width: 0;
+  max-width: 8.4ch;
+  overflow: hidden;
+  opacity: 0;
+  white-space: nowrap;
+  border-right: 0.045em solid #024ad8;
+}
+
+.hero-writing-wrap::before {
+  content: "Meka Asia";
+  visibility: hidden;
+}
+
+.hero-writing-meka {
+  animation: hero-type-meka 7.6s steps(9, end) infinite;
+}
+
+.hero-writing-property {
+  animation: hero-type-property 7.6s steps(8, end) infinite;
+}
+
+@keyframes hero-type-meka {
+  0%,
+  4% {
+    width: 0;
+    opacity: 1;
+    border-color: #024ad8;
+  }
+
+  24%,
+  42% {
+    width: 8.4ch;
+    opacity: 1;
+    border-color: #024ad8;
+  }
+
+  46% {
+    border-color: transparent;
+  }
+
+  50%,
+  52% {
+    width: 0;
+    opacity: 1;
+    border-color: #024ad8;
+  }
+
+  53%,
+  100% {
+    width: 0;
+    opacity: 0;
+  }
+}
+
+@keyframes hero-type-property {
+  0%,
+  51% {
+    width: 0;
+    opacity: 0;
+  }
+
+  52%,
+  56% {
+    width: 0;
+    opacity: 1;
+    border-color: #024ad8;
+  }
+
+  76%,
+  92% {
+    width: 7.5ch;
+    opacity: 1;
+    border-color: #024ad8;
+  }
+
+  96% {
+    border-color: transparent;
+  }
+
+  100% {
+    width: 0;
+    opacity: 1;
+    border-color: #024ad8;
+  }
+}
+
+.lombok-pattern-section {
+  background-color: #f0f4ff;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(240, 244, 255, 0.32),
+      rgba(255, 255, 255, 0.26) 44%,
+      rgba(240, 244, 255, 0.36)
+    ),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0.08)),
+    url("/patterns/architecture-blueprint-pattern.png");
+  background-position: center;
+  background-repeat: repeat;
+  background-size: auto, auto, 720px 480px;
+}
+
+.company-pattern {
+  isolation: isolate;
+}
+
+.pattern-grid {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(135deg, rgba(2, 74, 216, 0.08), transparent 42%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(21, 21, 21, 0.05) 0,
+      rgba(21, 21, 21, 0.05) 1px,
+      transparent 1px,
+      transparent 44px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(21, 21, 21, 0.04) 0,
+      rgba(21, 21, 21, 0.04) 1px,
+      transparent 1px,
+      transparent 44px
+    );
+}
+
+.pattern-band {
+  position: absolute;
+  border-radius: 999px;
+  background: rgba(2, 74, 216, 0.08);
+  transform: rotate(-18deg);
+}
+
+.pattern-band-a {
+  left: -12%;
+  top: 22%;
+  width: 68%;
+  height: 56px;
+}
+
+.pattern-band-b {
+  right: -14%;
+  bottom: 18%;
+  width: 72%;
+  height: 72px;
+  background: rgba(21, 21, 21, 0.05);
+}
+
+.pattern-panel {
+  position: absolute;
+  border: 1px solid #dedfd8;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 18px 54px rgba(21, 21, 21, 0.06);
+}
+
+.pattern-panel-a {
+  left: 9%;
+  top: 18%;
+  width: 30%;
+  height: 34%;
+}
+
+.pattern-panel-b {
+  left: 42%;
+  top: 28%;
+  width: 24%;
+  height: 48%;
+  border-color: rgba(2, 74, 216, 0.2);
+  background: rgba(240, 244, 255, 0.78);
+}
+
+.pattern-panel-c {
+  right: 8%;
+  top: 14%;
+  width: 20%;
+  height: 30%;
+}
+
+.pattern-dot {
+  position: absolute;
+  border-radius: 999px;
+  background: #024ad8;
+}
+
+.pattern-dot-a {
+  left: 17%;
+  bottom: 20%;
+  width: 10px;
+  height: 10px;
+}
+
+.pattern-dot-b {
+  right: 18%;
+  bottom: 28%;
+  width: 14px;
+  height: 14px;
+  opacity: 0.7;
+}
+
+.pattern-caption {
+  position: absolute;
+  left: 22px;
+  bottom: 22px;
+  border: 1px solid rgba(222, 223, 216, 0.9);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.78);
+  padding: 12px 14px;
+  backdrop-filter: blur(16px);
+}
+
+.pattern-caption span {
+  display: block;
+  color: #85857c;
+  font-size: 12px;
+}
+
+.pattern-caption strong {
+  display: block;
+  margin-top: 4px;
+  color: #151515;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.profile-slideshow-frame {
+  opacity: 0;
+  transform: scale(1.035);
+  animation: profile-slideshow-image 25s infinite;
+}
+
+@keyframes profile-slideshow-image {
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(1.035);
+  }
+
+  4%,
+  19% {
+    opacity: 1;
+  }
+
+  20% {
+    opacity: 0;
+    transform: scale(1);
+  }
+}
+
+.testimonial-pattern-card {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(180deg, rgba(4, 16, 32, 0.82), rgba(4, 16, 32, 0.92)),
+    url("/patterns/testimonial-batik-gold.png");
+  background-position: center;
+  background-repeat: repeat;
+  background-size: 260px auto;
+}
+
+.property-visual {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.visual-sky {
+  position: absolute;
+  inset: 0 0 38%;
+  background:
+    linear-gradient(180deg, rgba(2, 74, 216, 0.16), transparent 68%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(247, 248, 248, 0.05) 0,
+      rgba(247, 248, 248, 0.05) 1px,
+      transparent 1px,
+      transparent 42px
+    );
+}
+
+.visual-house {
+  position: absolute;
+  left: 9%;
+  right: 9%;
+  bottom: 22%;
+  display: grid;
+  grid-template-columns: 1fr 1.25fr 0.9fr;
+  align-items: end;
+  gap: 10px;
+}
+
+.visual-house span {
+  display: block;
+  border: 1px solid #d0d0c8;
+  background:
+    linear-gradient(180deg, rgba(247, 248, 248, 0.1), transparent),
+    #e9edf8;
+}
+
+.visual-house span:nth-child(1) {
+  height: 92px;
+  border-radius: 10px 10px 5px 5px;
+}
+
+.visual-house span:nth-child(2) {
+  height: 142px;
+  border-radius: 12px 12px 5px 5px;
+}
+
+.visual-house span:nth-child(3) {
+  height: 112px;
+  border-radius: 10px 10px 5px 5px;
+}
+
+.visual-ground {
+  position: absolute;
+  inset: auto 0 0;
+  height: 38%;
+  border-top: 1px solid #d0d0c8;
+  background:
+    repeating-linear-gradient(
+      -18deg,
+      rgba(138, 143, 152, 0.14) 0,
+      rgba(138, 143, 152, 0.14) 1px,
+      transparent 1px,
+      transparent 18px
+    ),
+    #ffffff;
+}
+
+.visual-caption {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  border: 1px solid #d0d0c8;
+  border-radius: 10px;
+  background: rgba(21, 21, 21, 0.82);
+  padding: 12px 14px;
+  backdrop-filter: blur(14px);
+}
+
+.visual-caption p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 12px;
+}
+
+.visual-caption strong {
+  display: block;
+  margin-top: 4px;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.project-image {
+  isolation: isolate;
+}
+
+.project-grid {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(2, 74, 216, 0.12), transparent 58%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(247, 248, 248, 0.05) 0,
+      rgba(247, 248, 248, 0.05) 1px,
+      transparent 1px,
+      transparent 36px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(247, 248, 248, 0.04) 0,
+      rgba(247, 248, 248, 0.04) 1px,
+      transparent 1px,
+      transparent 36px
+    );
+}
+
+.project-block {
+  position: absolute;
+  border: 1px solid #d0d0c8;
+  border-radius: 8px;
+  background:
+    linear-gradient(180deg, rgba(247, 248, 248, 0.11), transparent),
+    #e9edf8;
+}
+
+.project-block-a {
+  left: 12%;
+  bottom: 18%;
+  width: 34%;
+  height: 38%;
+}
+
+.project-block-b {
+  left: 40%;
+  bottom: 24%;
+  width: 32%;
+  height: 50%;
+}
+
+.project-block-c {
+  right: 11%;
+  bottom: 17%;
+  width: 20%;
+  height: 32%;
+}

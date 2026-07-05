@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1783182115695,
+      "tag": "0000_simple_union_jack",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1783267200000,
+      "tag": "0001_sales_managed_booking_docs",
+      "breakpoints": true
+    }
+  ]
+}
